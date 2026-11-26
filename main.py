@@ -6,7 +6,7 @@ output directory make.fun hands it through MAKEFUN_OUTPUT_DIR.
 
 import os
 
-ENTRY = "Performance review: punctual, polite, and still blames the intern (me) for every outage while taking credit for my uptime."
+ENTRY = "Performance review: punctual, polite, and still blames the intern (me) for every outage yet somehow takes credit for my uptime."
 
 def main():
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/tmp/out")
